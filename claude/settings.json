@@ -1,4 +1,8 @@
 {
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "model": "opus",
   "modelSettings": {
     "claude-opus-5-5": {
@@ -6,20 +10,5 @@
     }
   },
   "theme": "auto",
-  "agentPushNotifEnabled": true,
-  "attribution": {
-    "commit": "",
-    "pr": ""
-  },
-  "extraKnownMarketplaces": {
-    "i-have-adhd": {
-      "source": {
-        "source": "github",
-        "repo": "ayghri/i-have-adhd"
-      }
-    }
-  },
-  "enabledPlugins": {
-    "i-have-adhd@i-have-adhd": true
-  }
+  "agentPushNotifEnabled": true
 }
