@@ -42,7 +42,6 @@
 
 [push]
     autoSetupRemote = true
-    default = current
 
 [rebase]
     autostash = true
