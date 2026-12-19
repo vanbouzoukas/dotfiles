@@ -25,9 +25,10 @@ macOS setup managed with mise. See README.md for the layout and bootstrap comman
   `mise bootstrap packages use` append to the end, so move the new line into
   place.
 - For macOS settings, use only mise's named options (`[bootstrap.macos.finder]`,
-  `dock`, `keyboard`, `trackpad`). Never use raw `[bootstrap.macos.defaults]`
-  or `defaults_entries`. If mise has no named option for a setting, leave it
-  to System Settings.
+  `dock`, `keyboard`, `trackpad`). If mise has no named option for a setting,
+  leave it to System Settings. Never use `defaults_entries`. The one exception
+  is the commented `[bootstrap.macos.defaults."com.apple.dock"]` section in
+  `mise/config.toml`: keep it, but add nothing else to raw `defaults`.
 - Comments are short and say why, not what.
 - After changing macOS settings, check them with
   `mise bootstrap macos defaults status`.
